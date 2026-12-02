@@ -1,0 +1,9 @@
+# Generated during a run (examples from real runs are in examples/ and docs/)
+board/events.jsonl
+board/index.html
+mutator/secret.jsonl
+reviewer/approved/*
+!reviewer/approved/.gitkeep
+verifier/check_*.py
+__pycache__/
+.DS_Store
